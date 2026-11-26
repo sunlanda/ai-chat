@@ -1,1 +1,35 @@
+# dependencies
 node_modules/
+.pnp
+.pnp.js
+
+# build output
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# runtime data (SQLite database, uploaded knowledge files, local smoke tests)
+apps/server/data/
+.tmpdata/
+*.db
+*.db-wal
+*.db-shm
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env
+.env
+.env.local
+.env.*.local
+
+# editors / os
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

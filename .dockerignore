@@ -1,0 +1,12 @@
+node_modules
+.git
+.github
+.tmpdata
+**/dist
+**/data
+coverage
+*.log
+.env
+.env.*
+deploy/docker-compose.yml
+docs/*.png

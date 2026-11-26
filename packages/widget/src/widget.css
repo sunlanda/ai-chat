@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+@import '@ai-chat/chat-ui/styles.css';
+
+@source '../../chat-ui/src';
+
+/*
+ * Everything below ships inside a ShadowRoot, so the host page's CSS cannot
+ * leak in and ours cannot leak out. `:host` is the widget host element.
+ */
+:host {
+  all: initial;
+}
+
+:host,
+.ai-chat-theme {
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-size-adjust: 100%;
+}

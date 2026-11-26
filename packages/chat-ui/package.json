@@ -1,0 +1,28 @@
+{
+  "name": "@ai-chat/chat-ui",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Framework-agnostic React chat UI: SSE streaming, bilingual copy, image messages and RAG citations.",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./styles.css": "./src/styles/chat-ui.css"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "typescript": "^5.8.3"
+  }
+}

@@ -108,7 +108,9 @@ export function Hero({ onOpenChat }: HeroProps) {
           </div>
 
           <div className="flex items-center gap-2 border-t border-slate-100 px-4 py-3">
-            <div className="h-8 flex-1 rounded-full bg-slate-100" />
+            <div className="flex h-8 flex-1 items-center rounded-full bg-slate-100 px-3 text-[11px] text-slate-400">
+              {t('hero.previewPlaceholder')}
+            </div>
             <span className="grid h-8 w-8 place-items-center rounded-full bg-gradient-to-br from-brand-500 to-brand-700 text-white">
               <ArrowUpIcon className="h-4 w-4" />
             </span>

@@ -10,7 +10,12 @@ English: a self-hosted RAG customer-support platform — batch PDF/DOCX/Markdown
 ![react](https://img.shields.io/badge/React-19-61dafb)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
-![演示站与客服组件](docs/preview-widget.png)
+![演示站、客服组件与管理后台](docs/preview-landing.png)
+
+<p align="center">
+  <img src="docs/preview-widget.png" width="49%" alt="客服对话框：流式回答 + 原文出处" />
+  <img src="docs/preview-admin.png" width="49%" alt="管理后台：学习进度与嵌入代码" />
+</p>
 
 ---
 
